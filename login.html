@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <link rel="icon" type="image/svg+xml" href="images/tea-favicon.svg" />
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Вход - Wukong Tea</title>
+  <link rel="stylesheet" href="style.css">
+  <link id="page-style" rel="stylesheet" href="style.css">
+  <script src="js/main.js" defer></script>
+  <script src="js/cart.js" defer></script>
+  <script src="js/auth.js" defer></script>
+</head>
+<body id="account-page">
+<header class="site-header">
+  <div class="header-inner">
+    <a href="index.html" class="brand"><img class="logo" src="images/logo.png" alt="Wukong Tea"></a>
+    <nav class="site-nav">
+      <a href="index.html">Главная</a>
+      <a href="catalog.html">Каталог</a>
+      <a class="nav-guide" href="tea-path.html" title="Путь чая: знакомство с чайной культурой">Новичкам</a>
+      <a href="ceremonies.html">Церемонии</a>
+      <a href="about.html">О клубе</a>
+      <a href="contacts.html">Контакты</a>
+      <div class="nav-icons">
+        <a href="cart.html" title="Корзина">
+          <img src="images/cart-icon.svg" alt="Корзина">
+        </a>
+        <a class="active" aria-current="page" href="account.html" title="Личный кабинет">
+          <img src="images/profile-icon.svg" alt="Личный кабинет">
+        </a>
+      </div>
+    </nav>
+  </div>
+</header>
+<main class="page-shell">
+  <section class="profile-card auth-card" id="login">
+    <h1>Вход в личный кабинет</h1>
+    <form id="auth-form" autocomplete="off">
+      <label>Электронная почта
+        <input type="email" placeholder="name@example.com" required>
+      </label>
+      <label>Пароль
+        <input id="password" type="password" placeholder="Введите пароль" required>
+      </label>
+      <button type="submit">Войти</button>
+      <p id="auth-status" class="form-status" role="status"></p>
+    </form>
+    <p class="auth-switch">Нет аккаунта?
+      <a href="register.html">Зарегистрироваться</a>
+    </p>
+    <p class="auth-note">Для учебного входа укажите любую почту в формате name@example.com и любой пароль.</p>
+  </section>
+</main>
+<footer class="site-footer">
+  <div class="footer-inner">
+    <div class="footer-column"><strong>Wukong Tea</strong><p>Чайный клуб и магазин</p></div>
+    <nav class="footer-nav">
+      <a href="index.html">Главная</a>
+      <a href="catalog.html">Каталог</a>
+      <a href="tea-path.html">Новичкам</a>
+      <a href="ceremonies.html">Церемонии</a>
+      <a href="about.html">О клубе</a>
+      <a href="contacts.html">Контакты</a>
+      <a href="cart.html">Корзина</a>
+      <a class="active" aria-current="page" href="account.html">Личный кабинет</a>
+    </nav>
+    <div class="footer-column"><strong>Китайский чай</strong><p>Чайный клуб и магазин</p><p>Чайная культура и традиции</p></div>
+  </div>
+</footer>
+</body>
+</html>

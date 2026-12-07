@@ -1,0 +1,260 @@
+<!doctype html>
+
+<html lang="ru">
+  <head>
+    <link rel="icon" type="image/svg+xml" href="images/tea-favicon.svg" />
+    <meta charset="utf-8" />
+    <meta content="width=device-width, initial-scale=1.0" name="viewport" />
+    <title>Главная - Wukong Tea</title>
+    <link href="style.css" rel="stylesheet" />
+    <link href="style.css" id="page-style" rel="stylesheet" />
+    <script src="js/main.js" defer></script>
+  <script src="js/cart.js" defer></script>
+  </head>
+  <body id="home-page">
+    <header class="site-header">
+      <div class="header-inner">
+        <a class="brand" href="index.html"
+          ><img alt="Wukong Tea" class="logo" src="images/logo.png"
+        /></a>
+        <nav class="site-nav">
+          <a aria-current="page" class="active" href="index.html">Главная</a>
+          <a href="catalog.html">Каталог</a>
+          <a
+            class="nav-guide"
+            href="tea-path.html"
+            title="Путь чая: знакомство с чайной культурой"
+            >Новичкам</a
+          >
+          <a href="ceremonies.html">Церемонии</a>
+          <a href="about.html">О клубе</a>
+          <a href="contacts.html">Контакты</a>
+          <div class="nav-icons">
+            <a href="cart.html" title="Корзина">
+              <img alt="Корзина" src="images/cart-icon.svg" />
+            </a>
+            <a href="account.html" title="Личный кабинет">
+              <img alt="Личный кабинет" src="images/profile-icon.svg" />
+            </a>
+          </div>
+        </nav>
+      </div>
+    </header>
+    <main>
+      <section class="hero">
+        <div class="hero-content">
+          <h1>Китайский чай<br />и его культура</h1>
+          <p>
+            Не нужно знать все сорта, чтобы полюбить китайский чай. Откройте его
+            вкус, историю и искусство неторопливого чаепития.
+          </p>
+          <div class="hero-buttons">
+            <a class="button" href="catalog.html">Выбрать чай</a>
+            <a class="button secondary" href="ceremonies.html"
+              >Записаться на церемонию</a
+            >
+          </div>
+          <p class="hero-guide">
+            Впервые знакомитесь с китайским чаем?
+            <a href="tea-path.html">Начните свой путь →</a>
+          </p>
+        </div>
+      </section>
+      <section class="split intro-section section-box">
+        <img alt="Чайник и пиалы" src="images/home_320_6.jpg" />
+        <div class="section-copy">
+          <h2>О клубе</h2>
+          <p>
+            Wukong Tea объединяет чайный клуб и магазин. Здесь можно начать с
+            одной чашки, познакомиться с разными сортами и постепенно открыть
+            традиции китайского чаепития. Мы верим, что чайная культура
+            начинается с любопытства, а не со сложных правил.
+          </p>
+          <a class="button" href="about.html">Узнать больше</a>
+        </div>
+      </section>
+      <section class="popular section-frame" id="popular">
+        <div class="section-heading section-heading-center">
+          <span></span>
+          <div>
+            <h2>Популярные сорта</h2>
+            <p>Горные улуны и другие сорта китайского чая</p>
+          </div>
+          <span></span>
+        </div>
+        <div class="cards tea-grid">
+          <article class="tea-card" id="item-da-hong-pao">
+            <a class="product-link" href="product-da-hong-pao.html"
+              ><img alt="Да Хун Пао" src="images/catalog_1920_3.jpg"
+            /></a>
+            <div class="tea-card-body">
+              <h3>
+                <a class="product-link" href="product-da-hong-pao.html"
+                  >Да Хун Пао</a
+                >
+              </h3>
+              <p>Печёные орехи · древесина · карамель</p>
+              <p class="price"><strong>2 190 ₽</strong></p>
+              <div class="card-actions">
+                <a class="button secondary" href="product-da-hong-pao.html"
+                  >Подробнее</a
+                >
+                <button class="button add-cart" type="button" data-product="da-hong-pao" data-price="2190" data-kind="Улун · 50 г">В корзину</button>
+              </div>
+            </div>
+          </article>
+          <article class="tea-card" id="item-tie-guan-yin">
+            <a class="product-link" href="product-tie-guan-yin.html"
+              ><img
+                alt="Те Гуань Инь"
+                src="https://www.gaiwanstyle.com/images/light_roast_tieguanyin_7.jpg"
+            /></a>
+            <div class="tea-card-body">
+              <h3>
+                <a class="product-link" href="product-tie-guan-yin.html"
+                  >Те Гуань Инь</a
+                >
+              </h3>
+              <p>Сирень · цветы · свежая зелень</p>
+              <p class="price"><strong>1 890 ₽</strong></p>
+              <div class="card-actions">
+                <a class="button secondary" href="product-tie-guan-yin.html"
+                  >Подробнее</a
+                >
+                <button class="button add-cart" type="button" data-product="tie-guan-yin" data-price="1890" data-kind="Улун · 50 г">В корзину</button>
+              </div>
+            </div>
+          </article>
+          <article class="tea-card" id="item-shui-xian">
+            <a class="product-link" href="product-shui-xian.html"
+              ><img alt="Шуй Сянь" src="images/catalog_320_7.jpg"
+            /></a>
+            <div class="tea-card-body">
+              <h3>
+                <a class="product-link" href="product-shui-xian.html"
+                  >Шуй Сянь</a
+                >
+              </h3>
+              <p>Древесина · хлебная корочка · цветы</p>
+              <p class="price"><strong>1 690 ₽</strong></p>
+              <div class="card-actions">
+                <a class="button secondary" href="product-shui-xian.html"
+                  >Подробнее</a
+                >
+                <button class="button add-cart" type="button" data-product="shui-xian" data-price="1690" data-kind="Улун · 50 г">В корзину</button>
+              </div>
+            </div>
+          </article>
+          <article class="tea-card" id="item-dan-cong">
+            <a class="product-link" href="product-dan-cong.html"
+              ><img alt="Фэнхуан Дань Цун" src="images/home_1920_1.jpg"
+            /></a>
+            <div class="tea-card-body">
+              <h3>
+                <a class="product-link" href="product-dan-cong.html"
+                  >Фэнхуан Дань Цун</a
+                >
+              </h3>
+              <p>Орхидея · фрукты · мёд</p>
+              <p class="price"><strong>2 490 ₽</strong></p>
+              <div class="card-actions">
+                <a class="button secondary" href="product-dan-cong.html"
+                  >Подробнее</a
+                >
+                <button class="button add-cart" type="button" data-product="dan-cong" data-price="2490" data-kind="Улун · 50 г">В корзину</button>
+              </div>
+            </div>
+          </article>
+        </div>
+      </section>
+      <section class="section-frame first-tea" id="first-tea">
+        <p class="eyebrow">НАЧНИТЕ С ВКУСА</p>
+        <h2>Какой чай выбрать первым?</h2>
+        <p>
+          Не обязательно запоминать названия. Выберите то, что вам ближе по
+          вкусу.
+        </p>
+        <div class="taste-grid">
+          <a href="product-tie-guan-yin.html"
+            ><img
+              alt="Те Гуань Инь"
+              src="https://static.tildacdn.com/tild3838-3364-4836-b665-306634656131/________.jpg"
+            />
+            <div>
+              <h3>Цветочный и лёгкий</h3>
+              <p>Те Гуань Инь · мягкие цветочные ноты</p>
+              <span>Познакомиться →</span>
+            </div></a
+          >
+          <a href="product-dian-hong.html"
+            ><img
+              alt="Дянь Хун"
+              src="https://jiangnanart.shop/cdn/shop/files/007_8f727270-dc94-4f5d-a9ee-d2af3ce517dc.jpg?v=1733897998&amp;width=1946"
+            />
+            <div>
+              <h3>Тёплый и насыщенный</h3>
+              <p>Дянь Хун · мёд и сухофрукты</p>
+              <span>Познакомиться →</span>
+            </div></a
+          >
+          <a href="product-long-jing.html"
+            ><img
+              alt="Лун Цзин"
+              src="https://commons.wikimedia.org/wiki/Special:FilePath/Longjing%20tea%20steeping%20in%20gaiwan.jpg"
+            />
+            <div>
+              <h3>Свежий и ореховый</h3>
+              <p>Лун Цзин · зелень и каштан</p>
+              <span>Познакомиться →</span>
+            </div></a
+          >
+        </div>
+        <div class="hero-buttons">
+          <a class="button secondary" href="catalog.html"
+            >Посмотреть весь каталог</a
+          ><a class="button" href="tea-path.html">Путь чая: с чего начать →</a>
+        </div>
+      </section>
+      <section class="split ceremony-section section-box">
+        <div class="section-copy ceremony-copy">
+          <h2>Чайные церемонии</h2>
+          <p>
+            Погрузитесь в атмосферу традиционного китайского чаепития. На
+            церемонии знакомят с сортами чая, правилами заваривания и культурой
+            Поднебесной.
+          </p>
+          <a class="button secondary" href="ceremonies.html"
+            >Записаться на церемонию</a
+          >
+        </div>
+        <img
+          alt="Традиционное чаепитие"
+          src="https://kitau.ru/upload/medialibrary/db2/9zetwq01x0p2iy7s4lum5fbjx0095g1n/zavarivanie-chaya.jpg"
+        />
+      </section>
+    </main>
+    <footer class="site-footer">
+      <div class="footer-inner">
+        <div class="footer-column">
+          <strong>Wukong Tea</strong>
+          <p>Чайный клуб и магазин</p>
+        </div>
+        <nav class="footer-nav">
+          <a aria-current="page" class="active" href="index.html">Главная</a>
+          <a href="catalog.html">Каталог</a>
+          <a href="tea-path.html">Новичкам</a>
+          <a href="ceremonies.html">Церемонии</a>
+          <a href="about.html">О клубе</a>
+          <a href="contacts.html">Контакты</a>
+          <a href="cart.html">Корзина</a>
+          <a href="account.html">Личный кабинет</a>
+        </nav>
+        <div class="footer-column">
+          <strong>Китайский чай</strong>
+          <p>Чайный клуб и магазин</p>
+          <p>Чайная культура и традиции</p>
+        </div>
+      </div>
+    </footer>
+  </body>
+</html>

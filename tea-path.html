@@ -1,0 +1,114 @@
+<!DOCTYPE html>
+
+<html lang="ru">
+<head>
+    <link rel="icon" type="image/svg+xml" href="images/tea-favicon.svg" />
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Путь чая - Wukong Tea</title>
+<link href="style.css" rel="stylesheet"/>
+<link href="style.css" id="page-style" rel="stylesheet"/>
+<script src="js/main.js" defer></script>
+  <script src="js/cart.js" defer></script>
+</head>
+<body id="tea-path-page">
+<header class="site-header">
+<div class="header-inner">
+<a class="brand" href="index.html"><img alt="Wukong Tea" class="logo" src="images/logo.png"/></a>
+<nav class="site-nav">
+<a href="index.html">Главная</a>
+<a href="catalog.html">Каталог</a>
+<a aria-current="page" class="nav-guide active" href="tea-path.html" title="Путь чая: знакомство с чайной культурой">Новичкам</a>
+<a href="ceremonies.html">Церемонии</a>
+<a href="about.html">О клубе</a>
+<a href="contacts.html">Контакты</a>
+<div class="nav-icons">
+<a href="cart.html" title="Корзина">
+<img alt="Корзина" src="images/cart-icon.svg"/>
+</a>
+<a href="account.html" title="Личный кабинет">
+<img alt="Личный кабинет" src="images/profile-icon.svg"/>
+</a>
+</div>
+</nav>
+</div>
+</header>
+<main class="tea-path">
+<section class="path-hero">
+<div class="path-intro">
+<p class="eyebrow">WUKONG TEA / ПУТЕШЕСТВИЕ</p>
+<h1>Путь чая</h1>
+<p>От первого листа до первой осознанной чашки. Пять остановок на тропе к чайному храму — без сложных терминов и строгих ритуалов.</p>
+<a class="button" href="#leaf">Начать путешествие ↓</a>
+</div>
+</section>
+<nav aria-label="Остановки путешествия" class="path-nav">
+<a href="#leaf">01 Лист</a><a href="#types">02 Виды</a><a href="#taste">03 Вкус</a><a href="#brew">04 Заваривание</a><a href="#ritual">05 Чаепитие</a>
+</nav>
+<div class="path-stations">
+<section class="path-stop" id="leaf">
+<span class="path-number">01</span>
+<div class="path-panel">
+<div class="path-copy"><p class="eyebrow">У ПОДНОЖИЯ ГОРЫ</p><h2>Всё начинается с листа</h2><p>Зелёный, белый, красный чай и улун получают из одного растения — Camellia sinensis. Разница возникает благодаря тому, где чай вырос и как обработали его листья.</p><p>Горы, влажность, почва и время сбора влияют на характер чая. Поэтому даже два улуна могут сильно отличаться по вкусу.</p><a class="path-next" href="#types">Выше по тропе →</a></div>
+<img alt="Зелёные чайные плантации в горах" src="https://images.unsplash.com/photo-1689759071797-c8a3fa5ab66a?auto=format&amp;fit=crop&amp;w=1100&amp;q=82"/>
+</div>
+</section>
+<section class="path-stop" id="types">
+<span class="path-number">02</span>
+<div class="path-panel path-wide">
+<p class="eyebrow">РАЗВИЛКА</p><h2>Один лист, разные характеры</h2><p>При обработке листа меняются его цвет, аромат и вкус. Начните с направления, которое ближе вам.</p>
+<div class="path-types">
+<article><h3>Зелёный</h3><p>Свежий, травянистый, иногда ореховый.</p><a href="product-long-jing.html">Лун Цзин →</a></article>
+<article><h3>Белый</h3><p>Мягкий, тонкий, с цветочными и медовыми оттенками.</p><a href="product-bai-hao-yin-zhen.html">Бай Хао Инь Чжэнь →</a></article>
+<article><h3>Улун</h3><p>От свежих цветов до печёных орехов. Частично окисленный чай.</p><a href="product-tie-guan-yin.html">Те Гуань Инь →</a></article>
+<article><h3>Красный</h3><p>Насыщенный, фруктовый, медовый. В европейской традиции — чёрный чай.</p><a href="product-dian-hong.html">Дянь Хун →</a></article>
+<article><h3>Жёлтый</h3><p>Редкий вид чая с мягким вкусом и особой обработкой листьев. Пока его нет в нашем каталоге.</p></article>
+<article><h3>Тёмный и пуэр</h3><p>Шу пуэр отличается тёмным настоем и древесно-землистыми оттенками благодаря ферментации.</p><a href="product-shu-puer.html">Шу Пуэр →</a></article>
+</div><a class="path-next" href="#taste">Найти свой вкус →</a>
+</div>
+</section>
+<section class="path-stop" id="taste">
+<span class="path-number">03</span>
+<div class="path-panel path-wide"><p class="eyebrow">ТИХАЯ БЕСЕДКА</p><h2>Какой чай вам ближе?</h2><p>Выберите аромат, который хочется почувствовать. Откроется рекомендация для первой покупки.</p>
+<div class="path-choices">
+<div class="path-choice"><input id="taste-1" name="taste" type="radio"/><label for="taste-1">Цветы и свежесть</label><div class="path-answer">Начните с <a href="product-tie-guan-yin.html">Те Гуань Инь</a>: лёгкий цветочный улун.</div></div>
+<div class="path-choice"><input id="taste-2" name="taste" type="radio"/><label for="taste-2">Орехи и тёплая карамель</label><div class="path-answer">Попробуйте <a href="product-da-hong-pao.html">Да Хун Пао</a>: утёсный улун с печёными нотами.</div></div>
+<div class="path-choice"><input id="taste-3" name="taste" type="radio"/><label for="taste-3">Мёд и сухофрукты</label><div class="path-answer">Обратите внимание на <a href="product-dian-hong.html">Дянь Хун</a>: красный чай с мягкой сладостью.</div></div>
+</div><a class="path-next" href="#brew">Дальше — первая чашка →</a>
+</div>
+</section>
+<section class="path-stop" id="brew">
+<span class="path-number">04</span>
+<div class="path-panel">
+<img alt="Гайвань и чашки для чаепития" src="https://commons.wikimedia.org/wiki/Special:FilePath/Biluochun%20Gaiwan.JPG"/>
+<div class="path-copy"><p class="eyebrow">СТУПЕНИ</p><h2>Первая чашка</h2><p>Для начала достаточно чашки, ситечка и воды. Гайвань понадобится, если захочется попробовать короткие проливы.</p><ol class="path-steps"><li>Возьмите чай и воду по рекомендации на карточке сорта.</li><li>Дайте листьям настояться и перелейте чай в чашку.</li><li>Попробуйте аромат и вкус. Если слишком крепко — сократите время следующего заваривания.</li></ol><p>Не существует одной температуры для всех чаёв. Дайте напитку немного остыть перед первым глотком.</p><a href="product-gaiwan.html">Что такое гайвань? →</a></div>
+</div>
+</section>
+<section class="path-stop" id="ritual">
+<span class="path-number">05</span>
+<div class="path-panel"><div class="path-copy"><p class="eyebrow">У ВОРОТ ХРАМА</p><h2>Чай без спешки</h2><p>Чайная церемония — способ внимательного знакомства с напитком. В коротких проливах вкус меняется постепенно, а сравнивать впечатления можно вместе с друзьями.</p><p>Не обязательно повторять всё идеально. Начните с того, чтобы обратить внимание на аромат, тепло чашки и послевкусие.</p><a class="path-next" href="#temple">Последние ступени ↓</a></div><img alt="Чай разливают по небольшим пиалам" src="https://kingteamall.com/cdn/shop/products/O1CN01gcnjfs1Z5XQiihBJM__0-item_pic_f5030cb1-b269-4a54-b7c0-86088faca581.jpg?v=1602165196"/></div>
+</section>
+</div>
+<section class="temple-finish" id="temple">
+<img alt="Горный храм, к которому ведёт лестница" src="images/tea-temple.svg"/>
+<div class="temple-copy"><p class="eyebrow">ВЫ ДОШЛИ ДО ХРАМА</p><h2>Любой путь начинается с чашки</h2><p>Теперь у вас есть основа, чтобы выбрать чай и попробовать его дома. Продолжите путешествие в каталоге или познакомьтесь с чайной церемонией.</p><div class="hero-buttons"><a class="button" href="catalog.html">Выбрать первый чай</a><a class="button secondary" href="ceremonies.html">Посетить церемонию</a><a class="button secondary" href="index.html">Войти в храм · на главную</a></div></div>
+</section>
+</main>
+<footer class="site-footer">
+<div class="footer-inner">
+<div class="footer-column"><strong>Wukong Tea</strong><p>Чайный клуб и магазин</p></div>
+<nav class="footer-nav">
+<a href="index.html">Главная</a>
+<a href="catalog.html">Каталог</a>
+<a aria-current="page" class="active" href="tea-path.html">Новичкам</a>
+<a href="ceremonies.html">Церемонии</a>
+<a href="about.html">О клубе</a>
+<a href="contacts.html">Контакты</a>
+<a href="cart.html">Корзина</a>
+<a href="account.html">Личный кабинет</a>
+</nav>
+<div class="footer-column"><strong>Китайский чай</strong><p>Чайный клуб и магазин</p><p>Чайная культура и традиции</p></div>
+</div>
+</footer>
+</body>
+</html>

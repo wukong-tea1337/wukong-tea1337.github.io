@@ -1,0 +1,184 @@
+/* Путь чая: маршрут из пяти остановок */
+.path-hero {
+  padding: 80px 6%;
+  background: #ebd9c3 url("images/tea-temple-distant.svg") no-repeat right
+    center;
+  background-size: cover;
+}
+.path-intro {
+  width: 48%;
+  max-width: 560px;
+  padding: 32px;
+  background: #f4e7d5;
+  border: 1px solid #c79248;
+  border-radius: 12px;
+}
+.path-intro p {
+  max-width: 440px;
+}
+.path-nav {
+  display: flex;
+  justify-content: center;
+  flex-wrap: wrap;
+  gap: 12px 30px;
+  padding: 24px 4%;
+  border-bottom: 1px solid #d9a18b;
+}
+.path-nav a,
+.path-next {
+  font-weight: 600;
+  text-decoration: none;
+}
+.path-nav a:hover,
+.path-next:hover {
+  color: #786570;
+  text-decoration: underline;
+}
+.path-stations {
+  width: 88%;
+  max-width: 1300px;
+  margin: 56px auto;
+  border-left: 2px solid #c79248;
+  padding-left: 36px;
+}
+.path-stop {
+  margin-bottom: 56px;
+}
+.path-stop:last-child {
+  margin-bottom: 0;
+}
+.path-number {
+  display: block;
+  width: 44px;
+  line-height: 44px;
+  text-align: center;
+  margin: 0 0 14px -59px;
+  border-radius: 50%;
+  background: #49342d;
+  color: #f4e7d5;
+  font-weight: 600;
+}
+.path-panel {
+  display: flex;
+  align-items: center;
+  gap: 5%;
+  padding: 28px;
+  border: 1px solid #d9a18b;
+  border-radius: 12px;
+}
+.path-panel > img,
+.path-copy {
+  width: 47.5%;
+}
+.path-panel > img {
+  border-radius: 8px;
+}
+.path-wide {
+  display: block;
+}
+.path-types {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 16px;
+  margin: 24px 0;
+}
+.path-types article {
+  border-top: 2px solid #c79248;
+  padding: 20px 16px;
+  background: #ebd9c3;
+}
+.path-types p {
+  margin-bottom: 10px;
+}
+.path-choices {
+  margin: 24px 0;
+}
+.path-choice {
+  display: block;
+  border: 1px solid #d9a18b;
+  border-radius: 6px;
+  padding: 14px 18px;
+  margin: 12px 0;
+  cursor: pointer;
+}
+.path-choice:hover {
+  background: #ebd9c3;
+}
+.path-choice input {
+  margin-right: 10px;
+}
+.path-choice input:checked + label {
+  font-weight: 700;
+}
+.path-answer {
+  display: none;
+  padding: 12px 0 0;
+}
+.path-choice input:checked ~ .path-answer {
+  display: block;
+}
+.path-steps {
+  padding-left: 22px;
+}
+.path-steps li {
+  padding: 0 0 12px 6px;
+}
+.temple-finish {
+  text-align: center;
+  background: #ebd9c3;
+}
+.temple-finish img {
+  width: 100%;
+  max-height: 500px;
+  object-fit: cover;
+}
+.temple-copy {
+  width: 88%;
+  max-width: 800px;
+  margin: 0 auto;
+  padding: 34px 0 46px;
+}
+.temple-copy .hero-buttons {
+  justify-content: center;
+}
+@media (max-width: 768px) {
+  .path-hero {
+    padding: 44vw 4% 24px;
+    background-size: 100% auto;
+    background-position: center top;
+  }
+  .path-intro {
+    width: 100%;
+    padding: 18px;
+  }
+  .path-stations {
+    width: 94%;
+    padding-left: 20px;
+    margin: 28px auto;
+  }
+  .path-number {
+    width: 34px;
+    line-height: 34px;
+    margin-left: -38px;
+  }
+  .path-panel {
+    flex-direction: column;
+    align-items: stretch;
+    gap: 20px;
+    padding: 16px;
+  }
+  .path-panel > img,
+  .path-copy {
+    width: 100%;
+  }
+  .path-types {
+    grid-template-columns: 1fr;
+  }
+  .path-stop {
+    margin-bottom: 32px;
+  }
+}
+
+
+/* Иллюстрации образовательных блоков аккуратно кадрируются. */
+.path-panel > img { max-height: 520px; object-fit: cover; object-position: center; }

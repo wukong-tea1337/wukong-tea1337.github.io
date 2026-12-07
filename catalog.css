@@ -1,0 +1,41 @@
+/* Каталог */
+.catalog-layout { display: flex; align-items: flex-start; gap: 3%; border-top: 1px solid #D9A18B; padding-top: 25px; }
+.filters { width: 26%; min-width: 0; border: 1px solid #D9A18B; padding: 24px; border-radius: 10px; }
+.filters h2 { font-size: 35px; }
+.filters h3 { font: 600 22px Montserrat, Arial, sans-serif; margin-top: 30px; padding-bottom: 12px; border-bottom: 1px solid #D9A18B; }
+.category-tabs, .price-range { display: flex; gap: 8px; }
+.category-tabs a { flex: 1; text-align: center; padding: 10px 4px; border: 1px solid #D9A18B; border-radius: 5px; text-decoration: none; }
+.category-tabs .category-active { background: #49342D; color: #F4E7D5; }
+.category-tabs a:hover { background: #D9A18B; color: #302722; }
+.tea-options label { display: flex; align-items: center; gap: 8px; padding: 4px 6px; border-radius: 5px; font-weight: 500; }
+.tea-options span { display: block; width: 100%; padding: 4px 6px; border-radius: 5px; }
+.tea-options input:checked + span { background: #D9A18B; }
+.tea-options label:hover { background: #EBD9C3; }
+.price-range label { width: 50%; min-width: 0; }
+.price-range input { width: 100%; margin: 6px 0 14px; }
+.filters button { width: 100%; margin: 0 0 10px; }
+.filters > a { display: block; margin: 10px 0; text-decoration: none; }
+.filters > a:hover { text-decoration: underline; }
+.catalog-content { width: 71%; min-width: 0; }
+.search { width: 100%; margin-bottom: 30px; }
+.product-grid { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 16px; margin-bottom: 44px; }
+@media (max-width: 1100px) { .product-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
+@media (max-width: 950px) { .filters { width: 32%; padding: 16px; } .catalog-content { width: 65%; } }
+@media (max-width: 700px) {
+  .catalog-layout { flex-direction: column; }
+  .filters, .catalog-content { width: 100%; }
+  .filters { margin-bottom: 24px; }
+  .product-grid { grid-template-columns: 1fr; }
+}
+
+/* Компактные карточки каталога */
+.product-grid .tea-card { padding: 7px; display: flex; flex-direction: column; }
+.product-grid .tea-card img { aspect-ratio: 1.8; }
+.product-grid .tea-card-body { padding: 9px 5px 5px; flex: 1; display: flex; flex-direction: column; }
+.product-grid .tea-card-body h3 { font-size: 23px; }
+.product-grid .tea-card-body p { margin-bottom: 8px; font-size: 14px; }
+.product-grid .card-actions { margin-top: auto; gap: 6px; }
+.product-grid .card-actions .button { padding: 8px 6px; font-size: 13px; }
+@media (max-width: 420px) { .product-grid .card-actions { flex-wrap: wrap; } }
+
+.card-taste { color: #49342D; font-weight: 500; }

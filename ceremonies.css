@@ -1,0 +1,36 @@
+/* Чайные церемонии */
+.ceremony-hero { display: flex; align-items: center; width: 100%; }
+.ceremony-hero > div { width: 50%; padding: 5%; }
+.ceremony-hero img { width: 50%; aspect-ratio: 1.52; object-fit: cover; object-position: center; }
+.program { display: flex; align-items: center; gap: 5%;
+  padding: 32px 0; border-bottom: 1px solid #D9A18B; }
+.program > * { width: 47.5%; min-width: 0; }
+.program img { aspect-ratio: 1.85; object-fit: cover; border-radius: 12px; }
+.program:nth-of-type(2) { flex-direction: row-reverse; }
+.program div > p:first-child { font-size: 14px; font-weight: 600; color: #786570; }
+.conditions { display: flex; align-items: center; justify-content: space-between;
+  gap: 32px; margin-top: 38px; padding: 30px; background: #EBD9C3;
+  border: 1px solid #D9A18B; border-radius: 12px; }
+.conditions div { max-width: 70%; }
+.conditions p { margin-bottom: 0; }
+.conditions .button { flex-shrink: 0; background: #49342D; color: #F4E7D5; border-color: #49342D; }
+.conditions .button:hover { background: #D9A18B; color: #302722; border-color: #D9A18B; }
+@media (max-width: 700px) {
+  .ceremony-hero, .program, .program:nth-of-type(2), .conditions { flex-direction: column; align-items: stretch; }
+  .ceremony-hero > div, .ceremony-hero img, .program > *, .conditions div { width: 100%; max-width: 100%; }
+  .program { gap: 20px; padding: 24px 0; }
+  .conditions { padding: 20px; gap: 16px; }
+}
+
+.ceremony-faq { margin: 48px 0; }
+.ceremony-faq .faq-item { border-top: 1px solid #D9A18B; padding: 16px 0; }
+.ceremony-faq h3 { font-size: 24px; margin-bottom: 8px; }
+.ceremony-faq .faq-item p { margin: 12px 0 0; max-width: 850px; }
+
+
+/* Единые размеры фотографий программ и мобильная обрезка. */
+.ceremony-hero img { aspect-ratio: 3 / 2; max-height: 660px; object-fit: cover; }
+.program img { width: 100%; aspect-ratio: 16 / 9; max-height: 490px; object-fit: cover; object-position: center; }
+@media (max-width: 768px) {
+  .ceremony-hero img, .program img { aspect-ratio: 4 / 3; max-height: 340px; }
+}

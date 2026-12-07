@@ -1,0 +1,301 @@
+<!DOCTYPE html>
+
+<html lang="ru">
+<head>
+    <link rel="icon" type="image/svg+xml" href="images/tea-favicon.svg" />
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Каталог - Wukong Tea</title>
+<link href="style.css" rel="stylesheet"/>
+<link href="style.css" id="page-style" rel="stylesheet"/>
+<script src="js/main.js" defer></script>
+  <script src="js/cart.js" defer></script>
+  <script src="js/catalog.js" defer></script>
+</head>
+<body id="catalog-page">
+<header class="site-header">
+<div class="header-inner">
+<a class="brand" href="index.html"><img alt="Wukong Tea" class="logo" src="images/logo.png"/></a>
+<nav class="site-nav">
+<a href="index.html">Главная</a>
+<a aria-current="page" class="active" href="catalog.html">Каталог</a>
+<a class="nav-guide" href="tea-path.html" title="Путь чая: знакомство с чайной культурой">Новичкам</a>
+<a href="ceremonies.html">Церемонии</a>
+<a href="about.html">О клубе</a>
+<a href="contacts.html">Контакты</a>
+<div class="nav-icons">
+<a href="cart.html" title="Корзина">
+<img alt="Корзина" src="images/cart-icon.svg"/>
+</a>
+<a href="account.html" title="Личный кабинет">
+<img alt="Личный кабинет" src="images/profile-icon.svg"/>
+</a>
+</div>
+</nav>
+</div>
+</header>
+<main>
+<section class="page-shell">
+<h1>
+   Каталог чая и посуды
+  </h1>
+<p>
+   Китайский чай и традиционная посуда для чаепития
+  </p>
+<div class="catalog-layout">
+<aside class="filters">
+<h2>
+     Категории
+    </h2>
+<div class="category-tabs">
+<a class="category-active" href="#tea">
+      Чай
+     </a>
+<a href="#ware">
+      Посуда
+     </a>
+</div>
+<form id="filters">
+<h3>
+      Вид чая
+     </h3>
+<div class="tea-options">
+<label>
+<input checked="" name="tea" type="radio" value="all"/>
+       <span>Все сорта</span>
+      </label>
+<label>
+<input name="tea" type="radio" value="Улун"/>
+       <span>Улуны</span>
+      </label>
+<label>
+<input name="tea" type="radio" value="Пуэр"/>
+       <span>Пуэры</span>
+      </label>
+<label>
+<input name="tea" type="radio" value="Зелёный чай"/>
+       <span>Зелёный чай</span>
+      </label>
+<label>
+<input name="tea" type="radio" value="Белый чай"/>
+       <span>Белый чай</span>
+      </label>
+<label>
+<input name="tea" type="radio" value="Красный чай"/>
+       <span>Красный чай</span>
+      </label>
+</div>
+<h3>Цена, ₽</h3>
+<div class="price-range">
+<label>
+       От
+       <input id="price-min" aria-label="Цена от, ₽" min="0" step="1" type="number" value="0"/>
+</label>
+<label>
+       До
+       <input id="price-max" aria-label="Цена до, ₽" min="0" step="1" type="number" placeholder="Без ограничения"/>
+</label>
+</div>
+<button type="submit">
+      Применить
+     </button>
+<p id="price-status" role="status"></p>
+<button class="secondary" type="reset">
+      Сбросить
+     </button>
+</form>
+<h3>
+     Разделы каталога
+    </h3>
+<a href="#tea">
+     Китайский чай
+    </a>
+<a href="#ware">
+     Чайная посуда
+    </a>
+</aside>
+<section class="catalog-content">
+<input aria-label="Поиск товара" id="search" class="search" placeholder="Поиск товара" type="search"/>
+<p id="filter-status" role="status"></p>
+<h2 id="tea">
+     Китайский чай
+    </h2>
+<p>
+     Выберите сорт и добавьте понравившийся чай в корзину
+    </p>
+<div class="product-grid">
+<article class="tea-card" id="item-da-hong-pao">
+<a class="product-link" href="product-da-hong-pao.html"><img alt="Да Хун Пао" src="images/catalog_320_0.jpg">
+<div class="tea-card-body">
+<h3><a class="product-link" href="product-da-hong-pao.html">Да Хун Пао</a></h3>
+<p>
+        Улун · 50 г
+       </p><p class="card-taste">Печёные орехи · древесина · карамель</p>
+<p>
+<strong>
+         2 190 ₽
+        </strong>
+</p>
+<div class="card-actions">
+<a class="button secondary" href="product-da-hong-pao.html">Подробнее</a>
+<button class="button add-cart" type="button" data-product="da-hong-pao" data-price="2190" data-kind="Улун · 50 г">В корзину</button>
+</div>
+</div>
+</img></a></article>
+<article class="tea-card" id="item-tie-guan-yin">
+<a class="product-link" href="product-tie-guan-yin.html"><img alt="Те Гуань Инь" src="https://www.torrefacto.ru/upload/medialibrary/a72/6yqqkmfqahrbaea8kpz1oax7jvqsqyno.jpg"/></a>
+<div class="tea-card-body">
+<h3><a class="product-link" href="product-tie-guan-yin.html">Те Гуань Инь</a></h3>
+<p>
+        Улун · 50 г
+       </p><p class="card-taste">Сирень · цветы · свежая зелень</p>
+<p>
+<strong>
+         1 890 ₽
+        </strong>
+</p>
+<div class="card-actions">
+<a class="button secondary" href="product-tie-guan-yin.html">Подробнее</a>
+<button class="button add-cart" type="button" data-product="tie-guan-yin" data-price="1890" data-kind="Улун · 50 г">В корзину</button>
+</div>
+</div>
+</article>
+<article class="tea-card" id="item-shu-puer">
+<a class="product-link" href="product-shu-puer.html"><img alt="Шу Пуэр" src="images/cart_1920_1.jpg"/></a>
+<div class="tea-card-body">
+<h3><a class="product-link" href="product-shu-puer.html">Шу Пуэр</a></h3>
+<p>
+        Пуэр · 100 г
+       </p><p class="card-taste">Древесина · орехи · влажная земля</p>
+<p>
+<strong>
+         1 690 ₽
+        </strong>
+</p>
+<div class="card-actions">
+<a class="button secondary" href="product-shu-puer.html">Подробнее</a>
+<button class="button add-cart" type="button" data-product="shu-puer" data-price="1690" data-kind="Пуэр · 100 г">В корзину</button>
+</div>
+</div>
+</article>
+<article class="tea-card" id="item-long-jing">
+<a class="product-link" href="product-long-jing.html"><img alt="Лун Цзин" src="https://commons.wikimedia.org/wiki/Special:FilePath/Longjing%20tea%20after%20steeping.jpg"/></a>
+<div class="tea-card-body">
+<h3><a class="product-link" href="product-long-jing.html">Лун Цзин</a></h3>
+<p>
+        Зелёный чай · 50 г
+       </p><p class="card-taste">Каштан · свежая зелень · сладкие бобы</p>
+<p>
+<strong>
+         1 450 ₽
+        </strong>
+</p>
+<div class="card-actions">
+<a class="button secondary" href="product-long-jing.html">Подробнее</a>
+<button class="button add-cart" type="button" data-product="long-jing" data-price="1450" data-kind="Зелёный чай · 50 г">В корзину</button>
+</div>
+</div>
+</article>
+<article class="tea-card" id="item-bai-hao-yin-zhen">
+<a class="product-link" href="product-bai-hao-yin-zhen.html"><img alt="Бай Хао Инь Чжэнь" src="https://d27pcll2dx97vv.cloudfront.net/pub/media/catalog/product/s/u/superfine_silver_needle_m1.jpg"/></a>
+<div class="tea-card-body">
+<h3><a class="product-link" href="product-bai-hao-yin-zhen.html">Бай Хао Инь Чжэнь</a></h3>
+<p>
+        Белый чай · 30 г
+       </p><p class="card-taste">Сено · светлые цветы · мёд</p>
+<p>
+<strong>
+         2 390 ₽
+        </strong>
+</p>
+<div class="card-actions">
+<a class="button secondary" href="product-bai-hao-yin-zhen.html">Подробнее</a>
+<button class="button add-cart" type="button" data-product="bai-hao-yin-zhen" data-price="2390" data-kind="Белый чай · 30 г">В корзину</button>
+</div>
+</div>
+</article>
+<article class="tea-card" id="item-dian-hong">
+<a class="product-link" href="product-dian-hong.html"><img alt="Дянь Хун" src="images/home_shui_xian.jpg"/></a>
+<div class="tea-card-body">
+<h3><a class="product-link" href="product-dian-hong.html">Дянь Хун</a></h3>
+<p>
+        Красный чай · 50 г
+       </p><p class="card-taste">Мёд · сухофрукты · хлеб</p>
+<p>
+<strong>
+         1 290 ₽
+        </strong>
+</p>
+<div class="card-actions">
+<a class="button secondary" href="product-dian-hong.html">Подробнее</a>
+<button class="button add-cart" type="button" data-product="dian-hong" data-price="1290" data-kind="Красный чай · 50 г">В корзину</button>
+</div>
+</div>
+</article>
+<article class="tea-card" id="item-shui-xian"><a class="product-link" href="product-shui-xian.html"><img alt="Шуй Сянь" src="images/home_1920_5.jpg"/></a><div class="tea-card-body"><h3><a class="product-link" href="product-shui-xian.html">Шуй Сянь</a></h3><p>Улун · 50 г</p><p class="card-taste">Древесина · хлебная корочка · цветы</p><p><strong>1 690 ₽</strong></p><div class="card-actions"><a class="button secondary" href="product-shui-xian.html">Подробнее</a><button class="button add-cart" type="button" data-product="shui-xian" data-price="1690" data-kind="Улун · 50 г">В корзину</button></div></div></article><article class="tea-card" id="item-dan-cong"><a class="product-link" href="product-dan-cong.html"><img alt="Фэнхуан Дань Цун" src="images/catalog_320_5.jpg"/></a><div class="tea-card-body"><h3><a class="product-link" href="product-dan-cong.html">Фэнхуан Дань Цун</a></h3><p>Улун · 50 г</p><p class="card-taste">Орхидея · фрукты · мёд</p><p><strong>2 490 ₽</strong></p><div class="card-actions"><a class="button secondary" href="product-dan-cong.html">Подробнее</a><button class="button add-cart" type="button" data-product="dan-cong" data-price="2490" data-kind="Улун · 50 г">В корзину</button></div></div></article></div>
+<h2 id="ware">
+     Чайная посуда
+    </h2>
+<p>
+     Чайники и гайвани помогают правильно заваривать чай и раскрывать его вкус.
+    </p>
+<div class="product-grid">
+<article class="tea-card" id="item-yixing">
+<a class="product-link" href="product-yixing.html"><img alt="Исинский чайник" src="https://gaba.one/cdn/shop/articles/9022a705161ff42b7879d88f1fd6d0e8_d87051a0-2c14-4b73-9f01-76d19826fe7c.png?v=1771371154"/></a>
+<div class="tea-card-body">
+<h3><a class="product-link" href="product-yixing.html">Исинский чайник</a></h3>
+<p>
+        Для заваривания чая · 1 шт.
+       </p><p class="card-taste">Традиция глиняной посуды</p>
+<p>
+<strong>
+         3 290 ₽
+        </strong>
+</p>
+<div class="card-actions">
+<a class="button secondary" href="product-yixing.html">Подробнее</a>
+<button class="button add-cart" type="button" data-product="yixing" data-price="3290" data-kind="Чайная посуда · 1 шт.">В корзину</button>
+</div>
+</div>
+</article>
+<article class="tea-card" id="item-gaiwan">
+<a class="product-link" href="product-gaiwan.html"><img alt="Гайвань из фарфора" src="images/catalog_320_6.jpg"/></a>
+<div class="tea-card-body">
+<h3><a class="product-link" href="product-gaiwan.html">Гайвань из фарфора</a></h3>
+<p>
+        Для заваривания и дегустации · 1 шт.
+       </p><p class="card-taste">Один сосуд для разных сортов</p>
+<p>
+<strong>
+         1 490 ₽
+        </strong>
+</p>
+<div class="card-actions">
+<a class="button secondary" href="product-gaiwan.html">Подробнее</a>
+<button class="button add-cart" type="button" data-product="gaiwan" data-price="1490" data-kind="Чайная посуда · 1 шт.">В корзину</button>
+</div>
+</div>
+</article>
+</div>
+</section>
+</div>
+</section>
+</main>
+<footer class="site-footer">
+<div class="footer-inner">
+<div class="footer-column"><strong>Wukong Tea</strong><p>Чайный клуб и магазин</p></div>
+<nav class="footer-nav">
+<a href="index.html">Главная</a>
+<a aria-current="page" class="active" href="catalog.html">Каталог</a>
+<a href="tea-path.html">Новичкам</a>
+<a href="ceremonies.html">Церемонии</a>
+<a href="about.html">О клубе</a>
+<a href="contacts.html">Контакты</a>
+<a href="cart.html">Корзина</a>
+<a href="account.html">Личный кабинет</a>
+</nav>
+<div class="footer-column"><strong>Китайский чай</strong><p>Чайный клуб и магазин</p><p>Чайная культура и традиции</p></div>
+</div>
+</footer>
+</body>
+</html>

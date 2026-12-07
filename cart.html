@@ -1,0 +1,122 @@
+<!DOCTYPE html>
+
+<html lang="ru">
+<head>
+    <link rel="icon" type="image/svg+xml" href="images/tea-favicon.svg" />
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Корзина - Wukong Tea</title>
+<link href="style.css" rel="stylesheet"/>
+<link href="style.css" id="page-style" rel="stylesheet"/>
+<script src="js/main.js" defer></script>
+  <script src="js/cart.js" defer></script>
+  <script src="js/forms.js" defer></script>
+</head>
+<body id="cart-page">
+<header class="site-header">
+<div class="header-inner">
+<a class="brand" href="index.html"><img alt="Wukong Tea" class="logo" src="images/logo.png"/></a>
+<nav class="site-nav">
+<a href="index.html">Главная</a>
+<a href="catalog.html">Каталог</a>
+<a class="nav-guide" href="tea-path.html" title="Путь чая: знакомство с чайной культурой">Новичкам</a>
+<a href="ceremonies.html">Церемонии</a>
+<a href="about.html">О клубе</a>
+<a href="contacts.html">Контакты</a>
+<div class="nav-icons">
+<a aria-current="page" class="active" href="cart.html" title="Корзина">
+<img alt="Корзина" src="images/cart-icon.svg"/>
+</a>
+<a href="account.html" title="Личный кабинет">
+<img alt="Личный кабинет" src="images/profile-icon.svg"/>
+</a>
+</div>
+</nav>
+</div>
+</header>
+<main class="page-shell">
+      <section class="cart-page">
+        <h1>Корзина</h1>
+        <p class="cart-subtitle">
+          Проверьте выбранные товары и итоговую сумму
+        </p>
+        <div class="cart-layout">
+          <section class="cart-list">
+            <div class="cart-list-header">
+              <h2>Выбранные товары</h2>
+              <p id="cart-positions">0 позиций</p>
+            </div>
+
+            <div id="cart-items"></div>
+            <p id="cart-empty">Корзина пока пуста.</p>
+            <p class="cart-back">
+              <a href="catalog.html">← Продолжить покупки</a>
+            </p>
+          </section>
+
+          <aside class="order">
+            <h2>Итоги корзины</h2>
+            <div class="summary-row">
+              <span id="cart-count">Товары (0 шт.)</span
+              ><strong id="cart-subtotal">0 ₽</strong>
+            </div>
+            <div class="summary-row total">
+              <span>Итого</span><strong id="cart-total">0 ₽</strong>
+            </div>
+            <a class="button secondary checkout-link" href="#checkout"
+              >Перейти к проверке данных</a
+            >
+            <form id="checkout">
+              <h3>Данные для получения</h3>
+              <label
+                >Имя
+                <input
+                  type="text"
+                  placeholder="Ваше имя"
+                  autocomplete="off"
+                  required
+              /></label>
+              <label
+                >Телефон
+                <input
+                  type="tel"
+                  inputmode="tel"
+                  pattern="\+?[0-9]([ \(\)\-]*[0-9]){9,14}"
+                  maxlength="22"
+                  title="Введите от 10 до 15 цифр, допустимы пробелы, скобки, дефисы и начальный плюс"
+                  placeholder="+7 (___) ___-__-__"
+                  autocomplete="off"
+                  required
+              /></label>
+              <label>
+                Способ получения
+                <select>
+                  <option>Самовывоз</option>
+                  <option>Доставка</option>
+                </select>
+              </label>
+              <button type="submit">Проверить данные</button>
+              <p class="form-status" id="checkout-status" role="status"></p>
+            </form>
+          </aside>
+        </div>
+      </section>
+    </main>
+<footer class="site-footer">
+<div class="footer-inner">
+<div class="footer-column"><strong>Wukong Tea</strong><p>Чайный клуб и магазин</p></div>
+<nav class="footer-nav">
+<a href="index.html">Главная</a>
+<a href="catalog.html">Каталог</a>
+<a href="tea-path.html">Новичкам</a>
+<a href="ceremonies.html">Церемонии</a>
+<a href="about.html">О клубе</a>
+<a href="contacts.html">Контакты</a>
+<a aria-current="page" class="active" href="cart.html">Корзина</a>
+<a href="account.html">Личный кабинет</a>
+</nav>
+<div class="footer-column"><strong>Китайский чай</strong><p>Чайный клуб и магазин</p><p>Чайная культура и традиции</p></div>
+</div>
+</footer>
+</body>
+</html>

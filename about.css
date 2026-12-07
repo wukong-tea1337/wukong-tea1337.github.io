@@ -1,0 +1,154 @@
+/* О клубе */
+#about-page .page-shell {
+  width: 100%;
+  padding-top: 0;
+}
+.about-hero {
+  display: flex;
+  align-items: center;
+  background: #ebd9c3;
+}
+.about-hero-copy {
+  width: 44%;
+  padding: 5% 4% 5% 6%;
+}
+.about-hero img {
+  width: 56%;
+  aspect-ratio: 1.5;
+  object-fit: cover;
+}
+.about-hero-copy p {
+  max-width: 530px;
+}
+.quote-row {
+  width: 88%;
+  margin: 0 auto;
+  padding: 5% 0;
+  display: flex;
+  align-items: center;
+  gap: 8%;
+}
+.quote-row > div {
+  width: 46%;
+}
+.quote-row > div:last-child {
+  border-left: 1px solid #c79248;
+  padding-left: 4%;
+}
+.quote-row h2 {
+  font-style: italic;
+  font-weight: 400;
+}
+.legend-row {
+  width: 92%;
+  margin: 0 auto;
+  display: flex;
+  align-items: center;
+  gap: 5%;
+  border: 1px solid #d9a18b;
+  border-radius: 12px;
+  overflow: hidden;
+}
+.legend-row img {
+  width: 52%;
+  align-self: stretch;
+  object-fit: cover;
+  object-position: center;
+}
+.legend-copy {
+  width: 43%;
+  padding: 4% 4% 4% 0;
+}
+.culture-section,
+.club-approach {
+  width: 90%;
+  margin: 64px auto;
+}
+.culture-grid {
+  display: grid;
+  grid-template-columns: 2fr 1fr 1fr;
+  gap: 26px;
+}
+.culture-grid img {
+  width: 100%;
+  aspect-ratio: 1.55;
+  object-fit: cover;
+  border-radius: 10px;
+}
+.culture-grid h3 {
+  margin: 14px 0 8px;
+}
+.club-approach {
+  padding: 36px;
+  background: #ebd9c3;
+  border-radius: 12px;
+}
+.approach-grid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 24px;
+}
+.approach-grid article {
+  border-top: 1px solid #c79248;
+  padding-top: 18px;
+}
+.approach-grid span {
+  display: block;
+  font-size: 26px;
+  color: #49342d;
+  margin-bottom: 12px;
+}
+.invitation {
+  text-align: center;
+  padding: 20px 4% 40px;
+}
+.invitation-buttons {
+  justify-content: center;
+}
+@media (max-width: 768px) {
+  .about-hero,
+  .quote-row,
+  .legend-row {
+    flex-direction: column;
+    align-items: stretch;
+  }
+  .about-hero-copy,
+  .about-hero img,
+  .quote-row > div,
+  .legend-row img,
+  .legend-copy {
+    width: 100%;
+  }
+  .about-hero-copy,
+  .legend-copy {
+    padding: 24px 5%;
+  }
+  .about-hero img {
+    order: -1;
+  }
+  .quote-row > div:last-child {
+    border-left: 0;
+    padding-left: 0;
+  }
+  .culture-section,
+  .club-approach {
+    margin: 32px auto;
+  }
+  .club-approach {
+    padding: 20px;
+  }
+  .culture-grid,
+  .approach-grid {
+    grid-template-columns: 1fr;
+  }
+}
+
+
+/* Фотографии не увеличивают высоту блоков при смене источника. */
+.about-hero img { aspect-ratio: 3 / 2; max-height: 720px; object-fit: cover; }
+.legend-row img { max-height: 620px; object-fit: cover; }
+.culture-grid img { aspect-ratio: 3 / 2; object-fit: cover; }
+@media (max-width: 768px) {
+  .about-hero img { max-height: 340px; aspect-ratio: 4 / 3; }
+  .legend-row img { max-height: 340px; aspect-ratio: 4 / 3; }
+}
