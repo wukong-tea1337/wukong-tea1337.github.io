@@ -78,5 +78,5 @@ checkContactForm(
 
 checkContactForm(
   document.getElementById("profile-form"),
-  "Личные данные проверены. Это учебная форма.",
+  "Личные данные проверены.",
 );
